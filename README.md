@@ -6,7 +6,7 @@ A **web-based Age Calculator** that calculates your age between two dates in **y
 
 ## **Demo Screenshot**
 
-![Age-Calculator Screenshot](screenshot.png)  
+![Age-Calculator Screenshot](Agecalculator1.png)  
 *Replace `screenshot.png` with an actual screenshot of your project.*
 
 ---
